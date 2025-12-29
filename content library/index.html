@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kind Children • Content Library</title>
+
+    <!-- Tailwind + DaisyUI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Quicksand", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+    <div class="drawer lg:drawer-open">
+      <input id="app-drawer" type="checkbox" class="drawer-toggle" />
+
+      <!-- MAIN CONTENT -->
+      <div class="drawer-content p-6 space-y-6">
+        <!-- Page Header -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4"
+        >
+          <div>
+            <h1 class="text-2xl font-bold text-purple-800">
+              🎬 Content Library
+            </h1>
+            <p class="text-sm text-slate-500 mt-1">
+              Manage all uploaded content, metadata, and approvals
+            </p>
+          </div>
+          <div class="flex gap-3">
+            <button class="btn btn-primary btn-sm">Add New Video</button>
+            <button class="btn btn-outline btn-sm">Filter / Sort</button>
+          </div>
+        </div>
+
+        <!-- Content Table -->
+        <div
+          class="card bg-white border border-gray-200 rounded-xl shadow-lg p-4"
+        >
+         <div class="overflow-x-auto">
+  <table class="w-full border-separate border-spacing-y-2">
+    <!-- Table Head -->
+    <thead>
+      <tr class="text-left text-purple-700">
+        <th class="py-3 px-4 bg-purple-50 rounded-tl-lg">Thumbnail</th>
+        <th class="py-3 px-4 bg-purple-50">Title</th>
+        <th class="py-3 px-4 bg-purple-50">Description</th>
+        <th class="py-3 px-4 bg-purple-50">Duration</th>
+        <th class="py-3 px-4 bg-purple-50">Source</th>
+        <th class="py-3 px-4 bg-purple-50">Tags</th>
+        <th class="py-3 px-4 bg-purple-50">Status</th>
+        <th class="py-3 px-4 bg-purple-50 rounded-tr-lg">Actions</th>
+      </tr>
+    </thead>
+
+    <!-- Table Body -->
+    <tbody>
+      <!-- Sample Row -->
+      <tr class="bg-white rounded-xl shadow hover:shadow-lg transition-all duration-200">
+        <td class="py-3 px-4">
+          <div class="w-20 h-12 rounded-lg overflow-hidden shadow-sm">
+            <img src="https://via.placeholder.com/120x68.png" alt="Thumbnail" class="object-cover w-full h-full"/>
+          </div>
+        </td>
+        <td class="py-3 px-4 font-medium text-slate-800">Alphabet Songs</td>
+        <td class="py-3 px-4 text-sm text-slate-500">Fun ABC songs for kids</td>
+        <td class="py-3 px-4 text-sm text-slate-500">03:25</td>
+        <td class="py-3 px-4 text-sm text-slate-500">YouTube</td>
+        <td class="py-3 px-4 flex flex-wrap gap-1">
+          <span class="badge badge-sm badge-outline bg-purple-100 text-purple-700">Education</span>
+          <span class="badge badge-sm badge-outline bg-purple-100 text-purple-700">Songs</span>
+        </td>
+        <td class="py-3 px-4">
+          <span class="badge badge-success badge-outline">Approved</span>
+        </td>
+        <td class="py-3 px-4">
+          <div class="flex gap-2">
+            <button class="btn btn-xs btn-outline btn-primary w-1/2">Edit</button>
+            <button class="btn btn-xs btn-outline btn-error w-1/2">Delete</button>
+          </div>
+        </td>
+      </tr>
+
+      <tr class="bg-white rounded-xl shadow hover:shadow-lg transition-all duration-200">
+        <td class="py-3 px-4">
+          <div class="w-20 h-12 rounded-lg overflow-hidden shadow-sm">
+            <img src="https://via.placeholder.com/120x68.png" alt="Thumbnail" class="object-cover w-full h-full"/>
+          </div>
+        </td>
+        <td class="py-3 px-4 font-medium text-slate-800">Learning Colors</td>
+        <td class="py-3 px-4 text-sm text-slate-500">Interactive color learning</td>
+        <td class="py-3 px-4 text-sm text-slate-500">05:10</td>
+        <td class="py-3 px-4 text-sm text-slate-500">Direct Upload</td>
+        <td class="py-3 px-4 flex flex-wrap gap-1">
+          <span class="badge badge-sm badge-outline bg-pink-100 text-pink-700">Education</span>
+          <span class="badge badge-sm badge-outline bg-pink-100 text-pink-700">Colors</span>
+        </td>
+        <td class="py-3 px-4">
+          <span class="badge badge-warning badge-outline">Pending</span>
+        </td>
+        <td class="py-3 px-4">
+          <div class="flex gap-2">
+            <button class="btn btn-xs btn-outline btn-primary w-1/2">Edit</button>
+            <button class="btn btn-xs btn-outline btn-error w-1/2">Delete</button>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="drawer-side">
+        <label for="app-drawer" class="drawer-overlay"></label>
+        <div class="w-64 bg-white border-r min-h-full p-6">
+          <!-- logo -->
+          <div class="flex flex-col items-start mb-4 space-y-1">
+            <div class="flex items-center">
+              <span class="text-3xl">🌈</span>
+              <span class="ml-1 text-2xl font-bold text-gray-800"
+                >Kind Children</span
+              >
+            </div>
+            <p class="ml-1.5 text-gray-800">For your children</p>
+          </div>
+
+          <ul class="menu space-y-1">
+            <li>
+              <a class="bg-purple-100 text-purple-600 font-semibold"
+                >Dashboard</a
+              >
+            </li>
+            <li><a>Channel Management</a></li>
+            <li><a>Content Scheduling</a></li>
+            <li>
+              <a class="bg-purple-50 text-purple-700 font-medium rounded-lg"
+                >Content Library</a
+              >
+            </li>
+
+            <li class="menu-title mt-4">System</li>
+            <li>
+              <a
+                >Moderation
+                <span class="badge badge-warning ml-auto">8</span></a
+              >
+            </li>
+            <li><a>Analytics</a></li>
+            <li><a>User Management</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t mt-16">
+      <div
+        class="max-w-7xl mx-auto px-6 py-8 text-sm text-slate-500 flex justify-between"
+      >
+        <p>🌈 Kind Children • Safe streaming for kids</p>
+        <div class="flex gap-6">
+          <a class="hover:text-purple-600">Docs</a>
+          <a class="hover:text-purple-600">Privacy</a>
+          <a class="hover:text-purple-600">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
